@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little Lemon Restaurant</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'restaurant/css/style.css' %}">
+</head>
+<body>
+    <header>
+        <h1>🍋 Little Lemon</h1>
+        <p>Chicago — Mediterranean Restaurant</p>
+    </header>
+    <main>
+        <section class="hero">
+            <h2>Welcome to Little Lemon</h2>
+            <p>We are a family owned Mediterranean restaurant, focused on traditional recipes served with a modern twist.</p>
+        </section>
+        <section class="api-info">
+            <h2>API Endpoints</h2>
+            <ul>
+                <li><strong>GET/POST</strong> <code>/restaurant/menu/</code> — Menu items</li>
+                <li><strong>GET/PUT/DELETE</strong> <code>/restaurant/menu/&lt;id&gt;/</code> — Single menu item</li>
+                <li><strong>GET/POST</strong> <code>/restaurant/booking/</code> — Table bookings</li>
+                <li><strong>GET/PUT/DELETE</strong> <code>/restaurant/booking/&lt;id&gt;/</code> — Single booking</li>
+                <li><strong>POST</strong> <code>/auth/users/</code> — Register user</li>
+                <li><strong>POST</strong> <code>/auth/token/login/</code> — Obtain token</li>
+                <li><strong>POST</strong> <code>/auth/token/logout/</code> — Logout</li>
+                <li><strong>GET</strong> <code>/restaurant/users/me/</code> — Current user</li>
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Little Lemon Restaurant</p>
+    </footer>
+</body>
+</html>
